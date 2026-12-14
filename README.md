@@ -12,6 +12,7 @@
 - 地球近景可拖曳、縮放、切換比例。點「夜景特寫」查看城市燈光隨日落變亮的模擬效果。
 - 雙軌道全景提供日地月相對位置。軌道線和食象圖為簡化示意。
 - 我的星空預設採台北範例，請先選觀測城市、輸入座標或允許定位。時間以裝置時區顯示。
+- 「我的星空」可以分別開關星座圖案與連線。點「清單」勾選圖案，或選擇一個星座後點「只看所選」。點「天蠍示範」會切換到台北夏夜，按「回到現在」恢復即時時間。
 - AR 觀星使用後鏡頭與方向感測。選擇亮星並對準中心校準。若設備不支援，可用手動星圖。感測器與鏡頭視角會影響準確度，尚未完成手機實機驗證。
 
 播放時可以按「＋／−」或用速度選單改變模擬時間的快慢。按「回到現在」恢復即時觀測。
@@ -30,3 +31,9 @@
 - [three-globe](https://github.com/vasturiano/three-globe) 的地球夜景貼圖
 
 程式庫及星表的授權聲明保留在 index.html 中。
+
+## 星座插圖與定位資料
+
+85 幅圖涵蓋 88 個星座。船底座、船尾座及船帆座共用南船圖，蛇夫座與巨蛇座也合繪。
+
+[Stellarium 團隊的 Modern 星座圖集](https://github.com/Stellarium/stellarium/tree/master/skycultures/modern) 由 Orbit 轉繪為點線輪廓。原圖及點線改作採用 [Free Art License](https://artlibre.org/licence/lal/en/)。[星位錨點](https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/index.json) 經座標正規化，原資料及其改編採用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
