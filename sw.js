@@ -1,4 +1,4 @@
-const prefix='orbit-'+self.registration.scope+'-',version=prefix+'3dcf23905fce'
+const prefix='orbit-'+self.registration.scope+'-',version=prefix+'b389a025574b'
 const url=x=>new URL(x,self.registration.scope).href
 const files=['index.html','manifest.webmanifest','orbit180.png','orbit192.png','orbit512.png'].map(url)
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(version);await c.addAll(files.map(f=>new Request(f,{cache:'reload'})));await self.skipWaiting()})()))
