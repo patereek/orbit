@@ -9,7 +9,7 @@
 在 HTTPS 網站開啟 Orbit，點「安裝」查看步驟。iPhone 使用 Safari 的「分享」→「加入主畫面」。Android 使用 Chrome 選單的「安裝」。安裝後連網開啟一次，等候「離線星圖已就緒」。
 
 - 月亮觀測顯示月相、亮面比例、方位、仰角及月出月落。點「星圖找月亮」查看它在天空中的位置。
-- 地球近景可拖曳、縮放、切換比例。點「夜景特寫」查看城市燈光隨日落變亮的模擬效果。
+- 地球近景支援雙指縮放至 256 倍。選擇城市後點「聚焦地點」定位，再用右側 ＋／− 調整倍率。點「夜景特寫」查看城市燈光隨日落變亮的模擬效果。
 - 雙軌道全景提供日地月相對位置。軌道線和食象圖為簡化示意。
 - 我的星空預設採台北範例，請先選觀測城市、輸入座標或允許定位。時間以裝置時區顯示。
 - 「我的星空」可以分別開關星座圖案與連線。點「清單」勾選圖案，或選擇一個星座後點「只看所選」。點「天蠍示範」會切換到台北夏夜，按「回到現在」恢復即時時間。
@@ -37,3 +37,9 @@
 85 幅圖涵蓋 88 個星座。船底座、船尾座及船帆座共用南船圖，蛇夫座與巨蛇座也合繪。
 
 [Stellarium 團隊的 Modern 星座圖集](https://github.com/Stellarium/stellarium/tree/master/skycultures/modern) 由 Orbit 轉繪為點線輪廓。原圖及點線改作採用 [Free Art License](https://artlibre.org/licence/lal/en/)。[星位錨點](https://github.com/Stellarium/stellarium/blob/master/skycultures/modern/index.json) 經座標正規化，原資料及其改編採用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+
+## 地圖細節
+
+全球城市及海岸線取自 [Natural Earth](https://www.naturalearthdata.com/)，另補香港地名。香港附近內建 NASA GIBS 的 Blue Marble 和 2016 年 VIIRS Black Marble 日夜影像，並非即時攝影。
+
+其他地區可在「高清地圖」開啟連網圖磚。預設關閉。啟用後瀏覽器會向 [NASA GIBS](https://gibs.earthdata.nasa.gov/) 下載所見區域的影像，圖磚編號會顯示大致瀏覽範圍。

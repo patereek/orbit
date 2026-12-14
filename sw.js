@@ -1,6 +1,6 @@
-const prefix='orbit-'+self.registration.scope+'-',version=prefix+'b1a94d541716'
+const prefix='orbit-'+self.registration.scope+'-',version=prefix+'923cb763a94e'
 const url=x=>new URL(x,self.registration.scope).href
-const files=['index.html','manifest.webmanifest','orbit180.png','orbit192.png','orbit512.png'].map(url)
+const files=['index.html','geography.js','hktiles.js','manifest.webmanifest','orbit180.png','orbit192.png','orbit512.png'].map(url)
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(version);await c.addAll(files.map(f=>new Request(f,{cache:'reload'})));await self.skipWaiting()})()))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==version)await caches.delete(k);await self.clients.claim()})()))
 self.addEventListener('fetch',e=>{
